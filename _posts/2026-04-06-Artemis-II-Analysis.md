@@ -71,10 +71,10 @@ Since the Earth rotates, objects in this coordinate system appear to rise, move 
 from astropy.coordinates import get_body
 from astropy.coordinates import GCRS, ITRS, AltAz, EarthLocation
 
-# Houston TX
+# Houston TX: 29.7601 deg N, 95.3701 deg W
 location = EarthLocation(
     lat=29.7601*u.deg,
-    lon=95.3701*u.deg,
+    lon=-95.3701*u.deg,
     height=15*u.m
 )
 
@@ -103,14 +103,14 @@ moon_alt = moon_altaz.alt.degree
 moon_az = moon_altaz.az.degree
 ```
 
-The following figure captures the trajectory of the spacecraft (blue) and the Moon (orange) as seen in the sky from Houston, Texas, USA. The red point illustrates the location in the sky where the spacecraft reaches its furthest point from Earth, occurring at 12:05p.m. IST (7:05p.m. ET).
+The following figure captures the trajectory of the spacecraft (blue) and the Moon (orange) as seen in the sky from Houston, Texas, USA. The red point, shown in the left panel, illustrates the location in the sky where the spacecraft reaches its furthest point from Earth, occurring at 12:05p.m. IST (7:05p.m. ET).
 
 ![](/img/posts/Artemis-II-Analysis/Alt-az-trajectory.png)
 
 
 The left panel shows the full sky path, where the spacecraft rises above the horizon, traverses across the sky, and eventually sets, while the Moon follows its own apparent motion. The right panel provides a zoomed in view around the point of interest. 
 
-We do not observe the full trajectory because both the Earth's rotation and the Moon's motion around the Earth continuously change the apparent positions of objects in the sky. Since we are observing from a fixed location on Earth's surface, Only a portion of the spacecraft's trajectory is visible above the horizon at any given time. However, this perspective is useful, as it allows mission control in Houston, Texas, to determine where to look in the sky at a specific moment, which is essential for tracking the spacecraft and establishing communication links to send and receive signals.
+We do not observe the full trajectory or the point of interest from Houston because both Earth's rotation and the Moon's motion around Earth continuously change the apparent positions of objects in the sky. Since observations are made from a fixed location on Earth's surface, only a portion of the spacecraft's trajectory is visible above the horizon at any given time. As a result, the spacecraft must communicate with ground stations located at different positions around Earth. For the Artemis II mission, communication was supported by NASA's Deep Space Network, which includes antennas located in Goldstone (California, USA), Madrid (Spain), and Canberra (Australia).
 
 ## Conclusion
 
