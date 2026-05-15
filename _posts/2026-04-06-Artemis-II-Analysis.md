@@ -112,6 +112,8 @@ The left panel shows the full sky path, where the spacecraft rises above the hor
 
 We do not observe the full trajectory or the point of interest from Houston because both Earth's rotation and the Moon's motion around Earth continuously change the apparent positions of objects in the sky. Since observations are made from a fixed location on Earth's surface, only a portion of the spacecraft's trajectory is visible above the horizon at any given time. As a result, the spacecraft must communicate with ground stations located at different positions around Earth. For the Artemis II mission, communication was supported by NASA's Deep Space Network, which includes antennas located in Goldstone (California, USA), Madrid (Spain), and Canberra (Australia).
 
+> The code used to create the figures can be found [here](https://github.com/Louis-Finegan/Artemis-II-Ephemeris-Analysis).
+
 ## Conclusion
 
 As the Orion spacecraft makes history orbits close to the lunar surface, reaching distances further than any humans in history, Artemis II marks an important milestone in space exploration. In this post, we visualised the trajectory of the Artemis II mission, transforming it from Cartesian coordinates to an Earth based observational perspective. This mission serves as a stepping stone to putting astronauts to the Moon in later Artemis missions. 
