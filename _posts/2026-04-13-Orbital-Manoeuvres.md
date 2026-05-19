@@ -73,6 +73,8 @@ The satellite enters lunar orbit after approximately 3 days and remains in a sta
 
 A major challenge in this process is timing. If the TLI burn is performed too early or too late, the spacecraft will miss the Moon and instead return to Earth. To ensure interception, the burn must occur when the Moon is at the correct position in its orbit. This is quantified by the phase angle between the spacecraft and the Moon at the time of the burn. An angle of approximately $133.83^{\circ}$ is found to be optimal. 
 
+The code used to create the animations can be found [here](https://github.com/Louis-Finegan/Orbital-Manoeuvres).
+
 ## Conclusion
 
 Reaching the Moon is not simply a matter of travelling in a straight line. Instead, it requires careful planning, timing and precise calculations. This becomes even more critical for crewed missions, such as Artemis II. 
