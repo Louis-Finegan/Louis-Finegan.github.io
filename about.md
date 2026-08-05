@@ -8,11 +8,13 @@ background: '/img/bg-about.jpg'
 
 <img src='/img/Personal image.jpg' alt='Bio Picture'>
 
-I am an Irish Master of Science student in Mathematical Science at [Maynooth University](https://www.maynoothuniversity.ie/), and earned my [Bachelor of Science in Mathematical Sciences](https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/mathematics-and-statistics/news/the-class-of-2025-graduates.php) from [TU Dublin](https://www.tudublin.ie/). I explored areas such as, Cosmology, Quantum Field Theory, Fluid Mechanics, General Relativity, Statistics, Differential Equations, Numerical Analysis, and Machine Learning. I also dived into pure mathematics topics such as Ring and Field Theory, Group Theory, Differential Geometry and Real Analysis.
+I am an Irish graduate with a First Class Honours Master of Science in Mathematical Physics from [Maynooth University](https://www.maynoothuniversity.ie/) and a [First Class Honours Bachelor of Science in Mathematics and Statistics](https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/mathematics-and-statistics/news/the-class-of-2025-graduates.php) from [TU Dublin](https://www.tudublin.ie/). Throughout my studies, I developed a strong foundation in applied mathematics and theoretical physics, exploring areas including cosmology, quantum field theory, fluid mechanics, relativity, statistics, differential equations, numerical analysis and machine learning. I also studied pure mathematics, with interests in ring and field theory, group theory, differential geometry, and real analysis.
 
-I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student’s understanding and breaking down problems so they become clear and approachable. 
+I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable. 
 
 # My Mathematical Journey
+
+
 
 ## Bachelor of Science
 
