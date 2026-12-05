@@ -2,7 +2,7 @@
 layout: page
 title: About Me
 description: Mathematics, physics, and the next chapter.
-excerpt: "Louis Finegan on mathematics, physics, coding projects, and a move to San Francisco in January 2027."
+excerpt: "Louis Finegan on mathematics, physics, coding projects, and a move to the US in January 2027."
 background: '/img/bg-about.jpg'
 ---
 
@@ -29,10 +29,9 @@ I am an Irish graduate with a First Class Honours Master of Science in Mathemati
 I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable.
 
 <section class="about-box" aria-labelledby="next-chapter">
-  <h2 id="next-chapter">My next chapter: San Francisco</h2>
-  <p>In January 2027, I'll be moving to San Francisco. I'm looking forward to living somewhere new, meeting people, and finding out where my interest in mathematics and programming takes me next.</p>
-  <p>I'll be taking part in the <a href="https://travel.state.gov/content/dam/visas/exchange-visitor/Intern-Work-Travel-Program-Irish-1-19-2024.pdf">J-1 Intern Work and Travel programme</a>, which gives Irish students and recent graduates the opportunity to gain professional experience in their field of study and experience life in the United States for up to <strong>12 months</strong>. The internship follows a structured training plan agreed with the host company and approved by the programme sponsor.</p>
-  <p>My visa sponsorship is arranged through <strong>IENA</strong>, so a host company would not need to sponsor my visa. I'm looking for a paid data science, machine learning, or AI internship, available from <strong>1 February 2027</strong>. If you're working on something interesting in the Bay Area, or know of an opportunity, I'd love to <a href="mailto:louis.m.finegan@gmail.com">get in touch</a>.</p>
+  <h2 id="next-chapter">My next chapter: the US</h2>
+  <p>In <strong>January 2027</strong>, I'll be heading to the US through the J-1 Intern Work and Travel programme. I'm looking forward to meeting new people and exploring opportunities in data science, machine learning, and AI.</p>
+  <p>My visa sponsorship is arranged through <strong>IENA</strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
 </section>
 
 ## What I've been working on
