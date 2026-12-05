@@ -1,78 +1,73 @@
 ---
 layout: page
 title: About Me
-description: Mathematics, code, and my next chapter in San Francisco.
-excerpt: "Irish mathematics graduate moving to San Francisco in January 2027, seeking a paid data science, machine learning or AI internship from 1 February."
+description: Mathematics, physics, and the next chapter.
+excerpt: "Louis Finegan on mathematics, physics, coding projects, and a move to San Francisco in January 2027."
 background: '/img/bg-about.jpg'
 ---
 
 <style>
-  .about-intro { margin-bottom: 2rem; }
   .about-portrait { display: block; width: 100%; height: auto; margin-bottom: 1.5rem; border-radius: 8px; }
-  .about-intro p { margin: 0; }
-  .about-opportunity { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border-left: 4px solid #0085a1; }
-  .about-opportunity h2 { margin-top: 0; }
-  .about-opportunity p:last-child { margin-bottom: 0; }
-  .about-skills > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.25rem; padding: 1rem 0; border-bottom: 1px solid #e3e7e9; }
-  .about-skills dt { font-weight: 700; }
-  .about-skills dd { margin: 0; }
-  .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; }
+  .about-box { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border: 1px solid #e3e7e9; border-left: 4px solid #0085a1; border-radius: 0 8px 8px 0; }
+  .about-box h2 { margin-top: 0; }
+  .about-box p:last-child { margin-bottom: 0; }
+  .about-projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+  .about-project { padding: 1.25rem; border: 1px solid #e3e7e9; border-top: 3px solid #0085a1; border-radius: 0 0 8px 8px; }
+  .about-project h3 { margin-top: 0; font-size: 1.25rem; line-height: 1.4; }
+  .about-project p { margin: 1rem 0 0; }
+  .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid #e3e7e9; }
   .about-contact a { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 575px) {
-    .about-skills > div { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+    .about-projects { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
 
-<div class="about-intro">
-  <img class="about-portrait" src="{{ '/img/Personal%20image.jpg' | relative_url }}" alt="Louis Finegan">
-  <p>I'm Louis, an Irish mathematics graduate, programmer, and tutor. I enjoy taking a question, working out how to approach it mathematically, and writing code to explore the answer. Making sense of the results is what interests me most.</p>
-</div>
+<img class="about-portrait" src="{{ '/img/Personal%20image.jpg' | relative_url }}" alt="Louis Finegan">
 
-<section class="about-opportunity" aria-labelledby="next-chapter">
+I am an Irish graduatewith a First Class Honours Master of Science in Mathematical Physics from [Maynooth University](https://www.maynoothuniversity.ie/) and a [First Class Honours Bachelor of Science in Mathematics and Statistics](https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/mathematics-and-statistics/news/the-class-of-2025-graduates.php) from [TU Dublin](https://www.tudublin.ie/). Throughout my studies, I developed a strong foundation in applied mathematics and theoretical physics, exploring areas including cosmology, quantum field theory, fluid mechanics, relativity, statistics, differential equations, numerical analysis and machine learning. I also studied pure mathematics, with interests in ring and field theory, group theory, differential geometry, and real analysis.
+
+I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable.
+
+<section class="about-box" aria-labelledby="next-chapter">
   <h2 id="next-chapter">My next chapter: San Francisco</h2>
-  <p>I'm moving to San Francisco in January 2027 and looking for a paid, onsite or hybrid internship in data science, machine learning, or AI, starting from <strong>1 February 2027</strong>. I want to bring my mathematics and programming experience to a team working on practical problems, contribute to useful projects, and learn from the people around me.</p>
-  <p>I'm taking part in the <strong>J-1 Intern Work and Travel programme, with IENA as my visa sponsor</strong>, so I do not require an employer to sponsor my visa.</p>
-  <p>If your team is hiring, or you know someone I should speak to in the Bay Area, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
+  <p>In January 2027, I'll be moving to San Francisco. I'm looking forward to living somewhere new, meeting people, and finding out where my interest in mathematics and programming takes me next.</p>
+  <p>I'm looking for a paid data science, machine learning, or AI internship, available from <strong>1 February 2027</strong>. My J-1 programme is sponsored by IENA. If you're working on something interesting in the Bay Area, or know of an opportunity, I'd love to <a href="mailto:louis.m.finegan@gmail.com">get in touch</a>.</p>
 </section>
 
-## What I bring to a team
+## What I've been working on
 
-My research, personal projects, and work experience have helped me develop four critical skills that I want to build on in my next role.
+A lot of my projects start with something I want to understand. Sometimes that's a physical process I can simulate; other times it's a question I can explore with data. Here are a few I've been working on.
 
-<dl class="about-skills">
-  <div>
-    <dt>Building and evaluating models</dt>
-    <dd>In my personal <a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Airbnb price prediction project</a>, I compared models and feature sets using mean absolute error. I enjoy testing assumptions and checking whether a model improves predictions on unseen data, so its results can support informed decisions.</dd>
-  </div>
-  <div>
-    <dt>Solving problems with code</dt>
-    <dd>From preparing cosmological simulation initial conditions to <a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">modelling convection and diffusion</a>, I've used programming to turn mathematical ideas into experiments. I bring that approach to breaking down unfamiliar problems and finding workable solutions.</dd>
-  </div>
-  <div>
-    <dt>Checking the details</dt>
-    <dd>During my Systems QA placement at New Ireland Assurance, part of Bank of Ireland Group, I carried out manual and regression testing and documented issues. That experience taught me to examine unexpected behaviour, communicate problems clearly, and check that changes work as intended.</dd>
-  </div>
-  <div>
-    <dt>Explaining the results</dt>
-    <dd>Teaching mathematics at TU Dublin and Maynooth has taught me to adapt an explanation to the person in front of me. I use the same care in presenting technical work: explain the approach, make the findings understandable, and be clear about the limitations.</dd>
-  </div>
-</dl>
+<div class="about-projects">
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Airbnb prices in New York</a></h3>
+    <p>What can the details of an Airbnb listing tell us about its price? I've been exploring this with regression models, random forests, and gradient boosting, comparing which models and features give the lowest mean absolute error.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">Watching equations evolve</a></h3>
+    <p>I've used finite-difference methods to solve convection and diffusion equations in Python. Animating the solutions lets me watch how a quantity spreads or moves, and connect the differential equation to the behaviour it describes.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Orbital-Manoeuvres">Exploring orbital motion</a></h3>
+    <p>Alongside my Artemis II blog posts, I've simulated orbital transfers in C and plotted the trajectories in Python. I enjoy being able to follow a calculation through to a picture of the motion.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour">How we combine our senses</a></h3>
+    <p>My undergraduate dissertation explored how people combine sights and sounds. I compared statistical models of audiovisual integration with artificial neural networks, bringing probability and machine learning together around a question about human perception.</p>
+  </article>
+</div>
 
-Python is my main language, including NumPy, pandas, SciPy, Matplotlib, and scikit-learn. I also work with PyTorch, C, R, SQL, Git, and Linux, alongside Excel and tools such as Jira and Confluence.
+<section class="about-box" aria-labelledby="research-interests">
+  <h2 id="research-interests">From black holes to fluid dynamics</h2>
+  <p>My master's research focused on generating cosmological initial conditions for models containing primordial black holes, using modified input power spectra with GenetIC. It brought together my interests in cosmology, numerical methods, and scientific computing.</p>
+  <p>I'm also interested in fluid dynamics, differential equations, and statistical modelling. I like moving between the mathematics of a problem and what I can learn by computing or visualising a solution.</p>
+</section>
 
-## The mathematics behind my work
+## Writing things through
 
-I hold a **Master of Science in Mathematical Science, on the Mathematical Physics track, from Maynooth University** and a **Bachelor of Science (Honours) in Mathematical Sciences from TU Dublin**, both with First Class Honours. At TU Dublin, I received the **John M. Forde Medal** for finishing top of my class and the **Faculty Academic Excellence Award**.
+This website is where I work through ideas in mathematics and physics and share what I learn. Writing gives me a reason to slow down, understand each step, and think about how to explain it to someone else.
 
-My undergraduate research used [probabilistic models and neural networks](https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour) to study how people combine sensory information. My master's thesis, *Generation of Initial Conditions for Primordial Black Hole Abundant Cosmologies*, involved preparing initial conditions for simulations of universes containing primordial black holes. Both projects gave me experience connecting a scientific question to a computational model and interpreting what that model can tell us.
-
-## Why I write and teach
-
-I currently tutor at TU Dublin's Mathematics Learning Centre and previously taught tutorials and supported students at Maynooth University. I enjoy identifying where someone's understanding breaks down and helping them work through it.
-
-This website gives me another way to do that. I write about mathematics and physics because I enjoy communicating ideas and showing how they connect to the world, whether through the heat equation, the expansion of the universe, or my Artemis II trajectory calculations.
-
-As I prepare for San Francisco, I want to keep building, writing, and meeting people who share that curiosity. I'm keen to find a team where I can contribute, develop my skills, and excel in work that makes good use of mathematics and code.
+My posts range from the heat equation and the expansion of the universe to orbital mechanics. I often write code or make a visualisation alongside an explanation, because seeing the results can make an abstract idea much easier to understand.
 
 <nav class="about-contact" aria-label="Connect with Louis">
   <a href="mailto:louis.m.finegan@gmail.com">Email me</a>
