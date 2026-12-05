@@ -69,10 +69,3 @@ A lot of my projects start with something I want to understand. Sometimes that's
 This website is where I work through ideas in mathematics and physics and share what I learn. Writing gives me a reason to slow down, understand each step, and think about how to explain it to someone else.
 
 My posts range from the heat equation and the expansion of the universe to orbital mechanics. I often write code or make a visualisation alongside an explanation, because seeing the results can make an abstract idea much easier to understand.
-
-<nav class="about-contact" aria-label="Connect with Louis">
-  <a href="mailto:louis.m.finegan@gmail.com">Email me</a>
-  <a href="https://www.linkedin.com/in/louis-m-finegan/">Connect on LinkedIn</a>
-  <a href="https://github.com/Louis-Finegan">Explore my GitHub</a>
-  <a href="{{ '/posts' | relative_url }}">Read my writing</a>
-</nav>
