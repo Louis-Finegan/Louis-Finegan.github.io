@@ -1,53 +1,64 @@
 ---
 layout: page
 title: About Me
-description: Louis Finegan
+description: Mathematics, physics, and the next chapter.
+excerpt: "Louis Finegan on mathematics, physics, coding projects, and a move to the US in January 2027."
 background: '/img/bg-about.jpg'
 ---
 
+<style>
+  .about-portrait { display: block; width: 100%; height: auto; margin-bottom: 1.5rem; border-radius: 8px; }
+  .about-box { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border: 1px solid #e3e7e9; border-left: 4px solid #0085a1; border-radius: 0 8px 8px 0; }
+  .about-box h2 { margin-top: 0; }
+  .about-box p:last-child { margin-bottom: 0; }
+  .about-projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+  .about-project { padding: 1.25rem; border: 1px solid #e3e7e9; border-top: 3px solid #0085a1; border-radius: 0 0 8px 8px; }
+  .about-project h3 { margin-top: 0; font-size: 1.25rem; line-height: 1.4; }
+  .about-project p { margin: 1rem 0 0; }
+  .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid #e3e7e9; }
+  .about-contact a { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 575px) {
+    .about-projects { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
 
-<img src='/img/Personal image.jpg' alt='Bio Picture'>
+<img class="about-portrait" src="{{ '/img/Personal%20image.jpg' | relative_url }}" alt="Louis Finegan">
 
 I am an Irish graduate with a First Class Honours Master of Science in Mathematical Physics from [Maynooth University](https://www.maynoothuniversity.ie/) and a [First Class Honours Bachelor of Science in Mathematics and Statistics](https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/mathematics-and-statistics/news/the-class-of-2025-graduates.php) from [TU Dublin](https://www.tudublin.ie/). Throughout my studies, I developed a strong foundation in applied mathematics and theoretical physics, exploring areas including cosmology, quantum field theory, fluid mechanics, relativity, statistics, differential equations, numerical analysis and machine learning. I also studied pure mathematics, with interests in ring and field theory, group theory, differential geometry, and real analysis.
 
-I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable. 
+I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable.
 
-# My Mathematical Journey
+<section class="about-box" aria-labelledby="next-chapter">
+  <h2 id="next-chapter">My next chapter: the US</h2>
+  <p>In <strong>January 2027</strong>, I'll be heading to the US through the J-1 Intern Work and Travel programme. I'm looking forward to meeting new people and exploring opportunities in data science, machine learning, and AI.</p>
+  <p>My visa sponsorship is arranged through <strong>IENA</strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
+</section>
 
+## What I've been working on
 
+A lot of my projects start with something I want to understand. Sometimes that's a physical process I can simulate; other times it's a question I can explore with data. Here are a few I've been working on.
 
-## Bachelor of Science
+<div class="about-projects">
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Airbnb prices in New York</a></h3>
+    <p>What can the details of an Airbnb listing tell us about its price? I've been exploring this with regression models, random forests, and gradient boosting, comparing which models and features give the lowest mean absolute error.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">Watching equations evolve</a></h3>
+    <p>I've used finite-difference methods to solve convection and diffusion equations in Python. Animating the solutions lets me watch how a quantity spreads or moves, and connect the differential equation to the behaviour it describes.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Orbital-Manoeuvres">Exploring orbital motion</a></h3>
+    <p>Alongside my Artemis II blog posts, I've simulated orbital transfers in C and plotted the trajectories in Python. I enjoy being able to follow a calculation through to a picture of the motion.</p>
+  </article>
+  <article class="about-project">
+    <h3><a href="https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour">How we combine our senses</a></h3>
+    <p>My undergraduate dissertation explored how people combine sights and sounds. I compared statistical models of audiovisual integration with artificial neural networks, bringing probability and machine learning together around a question about human perception.</p>
+  </article>
+</div>
 
-- Statistics & regression analysis
-- Numerical Analysis
-- Differential Equations
-- Scientific Computing with Python
-- Machine Learning
-- Group Theory
-- Ring & Field Theory
-- Real Analysis
+## Writing things through
 
-## Master of Science
+This website is where I work through ideas in mathematics and physics and share what I learn. Writing gives me a reason to slow down, understand each step, and think about how to explain it to someone else.
 
-- Differential Geometry
-- High-performance Computing
-- Cosmology
-- Quantum Field Theory
-- Fluid Mechanics
-- General Relativity
-
-# Research Interests
-
-- Cosmology
-- Astrophysics
-- Quantum Field Theory in Curved Spacetime
-- Machine Learning
-- Quantum Gravity
-- Fluid Dynamics
-- Gravitational Waves
-- Black Holes
-- Statistical/data research
-- Computational Physics
-
-
-<!--TODO: add project dissertations/thesis'-->
+My posts range from the heat equation and the expansion of the universe to orbital mechanics. I often write code or make a visualisation alongside an explanation, because seeing the results can make an abstract idea much easier to understand.
