@@ -1,53 +1,84 @@
 ---
 layout: page
 title: About Me
-description: Louis Finegan
+description: Mathematics, code, and my next chapter in San Francisco.
+excerpt: "Irish mathematics graduate moving to San Francisco in January 2027, seeking a paid data science, machine learning or AI internship from 1 February."
 background: '/img/bg-about.jpg'
 ---
 
+<style>
+  .about-intro { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; }
+  .about-portrait { width: 140px; height: auto; flex: 0 0 140px; border-radius: 8px; }
+  .about-intro p { margin: 0; }
+  .about-opportunity { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border-left: 4px solid #0085a1; }
+  .about-opportunity h2 { margin-top: 0; }
+  .about-opportunity p:last-child { margin-bottom: 0; }
+  .about-skills > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 1.25rem; padding: 1rem 0; border-bottom: 1px solid #e3e7e9; }
+  .about-skills dt { font-weight: 700; }
+  .about-skills dd { margin: 0; }
+  .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; }
+  .about-contact a { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 575px) {
+    .about-intro { flex-direction: column; align-items: flex-start; }
+    .about-portrait { flex-basis: auto; width: 120px; }
+    .about-skills > div { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+  }
+</style>
 
-<img src='/img/Personal image.jpg' alt='Bio Picture'>
+<div class="about-intro">
+  <img class="about-portrait" src="{{ '/img/Personal%20image.jpg' | relative_url }}" alt="Louis Finegan">
+  <p>I'm Louis, an Irish mathematics graduate, programmer, and tutor. I enjoy taking a question, working out how to approach it mathematically, and writing code to explore the answer. Making sense of the results is what interests me most.</p>
+</div>
 
-I am an Irish graduate with a First Class Honours Master of Science in Mathematical Physics from [Maynooth University](https://www.maynoothuniversity.ie/) and a [First Class Honours Bachelor of Science in Mathematics and Statistics](https://www.tudublin.ie/explore/faculties-and-schools/computing-digital-data/mathematics-and-statistics/news/the-class-of-2025-graduates.php) from [TU Dublin](https://www.tudublin.ie/). Throughout my studies, I developed a strong foundation in applied mathematics and theoretical physics, exploring areas including cosmology, quantum field theory, fluid mechanics, relativity, statistics, differential equations, numerical analysis and machine learning. I also studied pure mathematics, with interests in ring and field theory, group theory, differential geometry, and real analysis.
+<section class="about-opportunity" aria-labelledby="next-chapter">
+  <h2 id="next-chapter">My next chapter: San Francisco</h2>
+  <p>I'm moving to San Francisco in January 2027 and looking for a paid, onsite or hybrid internship in data science, machine learning, or AI, starting from <strong>1 February 2027</strong>. I want to bring my mathematics and programming experience to a team working on practical problems, contribute to useful projects, and learn from the people around me.</p>
+  <p>I'm taking part in the <strong>J-1 Intern Work and Travel programme, with IENA as my visa sponsor</strong>, so I do not require an employer to sponsor my visa.</p>
+  <p>If your team is hiring, or you know someone I should speak to in the Bay Area, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
+</section>
 
-I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable. 
+## What I bring to a team
 
-# My Mathematical Journey
+My research, personal projects, and work experience have helped me develop four critical skills that I want to build on in my next role.
 
+<dl class="about-skills">
+  <div>
+    <dt>Building and evaluating models</dt>
+    <dd>In my personal <a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Airbnb price prediction project</a>, I compared models and feature sets using mean absolute error. I enjoy testing assumptions and checking whether a model improves predictions on unseen data, so its results can support informed decisions.</dd>
+  </div>
+  <div>
+    <dt>Solving problems with code</dt>
+    <dd>From preparing cosmological simulation initial conditions to <a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">modelling convection and diffusion</a>, I've used programming to turn mathematical ideas into experiments. I bring that approach to breaking down unfamiliar problems and finding workable solutions.</dd>
+  </div>
+  <div>
+    <dt>Checking the details</dt>
+    <dd>During my Systems QA placement at New Ireland Assurance, part of Bank of Ireland Group, I carried out manual and regression testing and documented issues. That experience taught me to examine unexpected behaviour, communicate problems clearly, and check that changes work as intended.</dd>
+  </div>
+  <div>
+    <dt>Explaining the results</dt>
+    <dd>Teaching mathematics at TU Dublin and Maynooth has taught me to adapt an explanation to the person in front of me. I use the same care in presenting technical work: explain the approach, make the findings understandable, and be clear about the limitations.</dd>
+  </div>
+</dl>
 
+Python is my main language, including NumPy, pandas, SciPy, Matplotlib, and scikit-learn. I also work with PyTorch, C, R, SQL, Git, and Linux, alongside Excel and tools such as Jira and Confluence.
 
-## Bachelor of Science
+## The mathematics behind my work
 
-- Statistics & regression analysis
-- Numerical Analysis
-- Differential Equations
-- Scientific Computing with Python
-- Machine Learning
-- Group Theory
-- Ring & Field Theory
-- Real Analysis
+I hold a **Master of Science in Mathematical Science, on the Mathematical Physics track, from Maynooth University** and a **Bachelor of Science (Honours) in Mathematical Sciences from TU Dublin**, both with First Class Honours. At TU Dublin, I received the **John M. Forde Medal** for finishing top of my class and the **Faculty Academic Excellence Award**.
 
-## Master of Science
+My undergraduate research used [probabilistic models and neural networks](https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour) to study how people combine sensory information. My master's thesis, *Generation of Initial Conditions for Primordial Black Hole Abundant Cosmologies*, involved preparing initial conditions for simulations of universes containing primordial black holes. Both projects gave me experience connecting a scientific question to a computational model and interpreting what that model can tell us.
 
-- Differential Geometry
-- High-performance Computing
-- Cosmology
-- Quantum Field Theory
-- Fluid Mechanics
-- General Relativity
+## Why I write and teach
 
-# Research Interests
+I currently tutor at TU Dublin's Mathematics Learning Centre and previously taught tutorials and supported students at Maynooth University. I enjoy identifying where someone's understanding breaks down and helping them work through it.
 
-- Cosmology
-- Astrophysics
-- Quantum Field Theory in Curved Spacetime
-- Machine Learning
-- Quantum Gravity
-- Fluid Dynamics
-- Gravitational Waves
-- Black Holes
-- Statistical/data research
-- Computational Physics
+This website gives me another way to do that. I write about mathematics and physics because I enjoy communicating ideas and showing how they connect to the world, whether through the heat equation, the expansion of the universe, or my Artemis II trajectory calculations.
 
+As I prepare for San Francisco, I want to keep building, writing, and meeting people who share that curiosity. I'm keen to find a team where I can contribute, develop my skills, and excel in work that makes good use of mathematics and code.
 
-<!--TODO: add project dissertations/thesis'-->
+<nav class="about-contact" aria-label="Connect with Louis">
+  <a href="mailto:louis.m.finegan@gmail.com">Email me</a>
+  <a href="https://www.linkedin.com/in/louis-m-finegan/">Connect on LinkedIn</a>
+  <a href="https://github.com/Louis-Finegan">Explore my GitHub</a>
+  <a href="{{ '/posts' | relative_url }}">Read my writing</a>
+</nav>
