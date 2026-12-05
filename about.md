@@ -58,12 +58,6 @@ A lot of my projects start with something I want to understand. Sometimes that's
   </article>
 </div>
 
-<section class="about-box" aria-labelledby="research-interests">
-  <h2 id="research-interests">Research interests</h2>
-  <p>My master's research focused on generating cosmological initial conditions for models containing primordial black holes, using modified input power spectra with GenetIC. It brought together my interests in cosmology, numerical methods, and scientific computing.</p>
-  <p>I'm also interested in fluid dynamics, differential equations, and statistical modelling. I like moving between the mathematics of a problem and what I can learn by computing or visualising a solution.</p>
-</section>
-
 ## Writing things through
 
 This website is where I work through ideas in mathematics and physics and share what I learn. Writing gives me a reason to slow down, understand each step, and think about how to explain it to someone else.
