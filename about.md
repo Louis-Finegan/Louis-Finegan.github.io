@@ -31,7 +31,8 @@ I am a passionate learner and enjoy research in Applied Mathematics. Beyond my s
 <section class="about-box" aria-labelledby="next-chapter">
   <h2 id="next-chapter">My next chapter: San Francisco</h2>
   <p>In January 2027, I'll be moving to San Francisco. I'm looking forward to living somewhere new, meeting people, and finding out where my interest in mathematics and programming takes me next.</p>
-  <p>I'm looking for a paid data science, machine learning, or AI internship, available from <strong>1 February 2027</strong>. My J-1 programme is sponsored by IENA. If you're working on something interesting in the Bay Area, or know of an opportunity, I'd love to <a href="mailto:louis.m.finegan@gmail.com">get in touch</a>.</p>
+  <p>I'll be taking part in the <a href="https://travel.state.gov/content/dam/visas/exchange-visitor/Intern-Work-Travel-Program-Irish-1-19-2024.pdf">J-1 Intern Work and Travel programme</a>, which gives Irish students and recent graduates the opportunity to gain professional experience in their field of study and experience life in the United States for up to <strong>12 months</strong>. The internship follows a structured training plan agreed with the host company and approved by the programme sponsor.</p>
+  <p>My visa sponsorship is arranged through <strong>IENA</strong>, so a host company would not need to sponsor my visa. I'm looking for a paid data science, machine learning, or AI internship, available from <strong>1 February 2027</strong>. If you're working on something interesting in the Bay Area, or know of an opportunity, I'd love to <a href="mailto:louis.m.finegan@gmail.com">get in touch</a>.</p>
 </section>
 
 ## What I've been working on
@@ -58,7 +59,7 @@ A lot of my projects start with something I want to understand. Sometimes that's
 </div>
 
 <section class="about-box" aria-labelledby="research-interests">
-  <h2 id="research-interests">From black holes to fluid dynamics</h2>
+  <h2 id="research-interests">Research interests</h2>
   <p>My master's research focused on generating cosmological initial conditions for models containing primordial black holes, using modified input power spectra with GenetIC. It brought together my interests in cosmology, numerical methods, and scientific computing.</p>
   <p>I'm also interested in fluid dynamics, differential equations, and statistical modelling. I like moving between the mathematics of a problem and what I can learn by computing or visualising a solution.</p>
 </section>
