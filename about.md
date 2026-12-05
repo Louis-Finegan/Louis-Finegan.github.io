@@ -7,8 +7,8 @@ background: '/img/bg-about.jpg'
 ---
 
 <style>
-  .about-intro { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem; }
-  .about-portrait { width: 140px; height: auto; flex: 0 0 140px; border-radius: 8px; }
+  .about-intro { margin-bottom: 2rem; }
+  .about-portrait { display: block; width: 100%; height: auto; margin-bottom: 1.5rem; border-radius: 8px; }
   .about-intro p { margin: 0; }
   .about-opportunity { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border-left: 4px solid #0085a1; }
   .about-opportunity h2 { margin-top: 0; }
@@ -19,8 +19,6 @@ background: '/img/bg-about.jpg'
   .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; }
   .about-contact a { text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 575px) {
-    .about-intro { flex-direction: column; align-items: flex-start; }
-    .about-portrait { flex-basis: auto; width: 120px; }
     .about-skills > div { grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
   }
 </style>
