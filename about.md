@@ -29,8 +29,9 @@ I am an Irish graduate with a First Class Honours Master of Science in Mathemati
 I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable.
 
 <section class="about-box" aria-labelledby="next-chapter">
-  <h2 id="next-chapter">My next chapter: the US</h2>
-  <p>In <strong>January 2027</strong>, I'll be heading to the US through the J-1 Intern Work and Travel programme. I'm looking forward to meeting new people and exploring opportunities in data science, machine learning, and AI.</p>
+  <h2 id="next-chapter">Taking my mathematics to the US</h2>
+  <p>In <strong>January 2027</strong>, I'll be heading to the US through the J-1 Intern Work and Travel programme. This cultural exchange programme gives Irish students and recent graduates the opportunity to spend up to <strong>12 months</strong> gaining professional experience through a structured internship related to their studies, while experiencing life in the US.</p>
+  <p>I hope to use this time to apply my mathematics and programming to practical problems, learn from people with different backgrounds, and see how ideas develop into projects outside a university setting. I'm particularly interested in data science, machine learning, and AI. Alongside the work, I'm looking forward to meeting new people, exploring somewhere new, and building connections.</p>
   <p>My visa sponsorship is arranged through <strong>IENA</strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
 </section>
 
