@@ -29,7 +29,7 @@ I am an Irish graduate with a First Class Honours Master of Science in Mathemati
 I am a passionate learner and enjoy research in Applied Mathematics. Beyond my studies, I have found a real passion for teaching as a tutor at Maynooth University. I enjoy the challenge of identifying gaps in a student's understanding and breaking down problems so they become clear and approachable.
 
 <section class="about-box" aria-labelledby="next-chapter">
-  <h2 id="next-chapter">Next Chapter: United States of America</h2>
+  <h2 id="next-chapter">My Next Chapter: United States of America</h2>
   <p>In <strong>January 2027</strong>, I'll be heading to the US through the J-1 Intern Work and Travel programme. This cultural exchange programme gives Irish students and recent graduates the opportunity to spend up to <strong>12 months</strong> gaining professional experience through a structured internship related to their studies, while experiencing life in the US.</p>
   <p>I hope to use this time to apply my mathematics and programming to practical problems, learn from people with different backgrounds, and see how ideas develop into projects outside a university setting. I'm particularly interested in data science, machine learning, and AI. Alongside the work, I'm looking forward to participating in cultural activities, exploring new places, and building connections with the people I meet.</p>
   <p>My visa sponsorship is arranged through <strong><a href="https://www.iena.org/employers/">IENA</a></strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
@@ -41,11 +41,11 @@ A lot of my projects start with something I want to understand. Sometimes that's
 
 <div class="about-projects">
   <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Airbnb prices in New York</a></h3>
+    <h3><a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Predicting Airbnb prices in New York City</a></h3>
     <p>What can the details of an Airbnb listing tell us about its price? I've been exploring this with regression models, random forests, and gradient boosting, comparing which models and features give the lowest mean absolute error.</p>
   </article>
   <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">Watching equations evolve</a></h3>
+    <h3><a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">Diffusion-Convection Equation</a></h3>
     <p>I've used finite-difference methods to solve convection and diffusion equations in Python. Animating the solutions lets me watch how a quantity spreads or moves, and connect the differential equation to the behaviour it describes.</p>
   </article>
   <article class="about-project">
@@ -53,7 +53,7 @@ A lot of my projects start with something I want to understand. Sometimes that's
     <p>Alongside my Artemis II blog posts, I've simulated orbital transfers in C and plotted the trajectories in Python. I enjoy being able to follow a calculation through to a picture of the motion.</p>
   </article>
   <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour">How we combine our senses</a></h3>
+    <h3><a href="https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour">Artifical Neural Networks applied to Multisensory Behaviour</a></h3>
     <p>My undergraduate dissertation explored how people combine sights and sounds. I compared statistical models of audiovisual integration with artificial neural networks, bringing probability and machine learning together around a question about human perception.</p>
   </article>
 </div>
