@@ -57,9 +57,3 @@ A lot of my projects start with something I want to understand. Sometimes that's
     <p>My undergraduate dissertation explored how people combine sights and sounds. I compared statistical models of audiovisual integration with artificial neural networks, bringing probability and machine learning together around a question about human perception.</p>
   </article>
 </div>
-
-## Writing things through
-
-This website is where I work through ideas in mathematics and physics and share what I learn. Writing gives me a reason to slow down, understand each step, and think about how to explain it to someone else.
-
-My posts range from the heat equation and the expansion of the universe to orbital mechanics. I often write code or make a visualisation alongside an explanation, because seeing the results can make an abstract idea much easier to understand.
