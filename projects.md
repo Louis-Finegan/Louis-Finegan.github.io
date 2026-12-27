@@ -7,20 +7,16 @@ permalink: /projects/
 ---
 
 <style>
-  .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+  .project-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin: 1.5rem 0 2rem; }
   .project-card { padding: 1.25rem; border: 1px solid #e3e7e9; border-top: 3px solid #0085a1; border-radius: 0 0 8px 8px; overflow-wrap: break-word; }
-  .project-featured { grid-column: 1 / -1; }
   .project-card h3 { margin-top: 0; font-size: 1.25rem; line-height: 1.4; }
   .project-card p { margin: 1rem 0 0; }
   .project-links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
   .project-links a { text-decoration: underline; text-underline-offset: 3px; }
-  @media (max-width: 575px) {
-    .project-grid { grid-template-columns: minmax(0, 1fr); }
-  }
 </style>
 
 <div class="project-grid">
-  <article class="project-card project-featured">
+  <article class="project-card">
     <h3><a href="https://github.com/Louis-Finegan/ScoutReachFlow">ScoutReachFlow</a></h3>
     <p>I built ScoutReachFlow during my search for graduate training opportunities in the United States. It is an open-source workflow for opportunity scouting, company research and outreach, with independent review and control over what is sent.</p>
     <p class="project-links"><a href="https://louis-finegan.github.io/ScoutReachFlow/">Documentation</a><a href="https://github.com/Louis-Finegan/ScoutReachFlow/releases/latest">Latest release</a></p>
