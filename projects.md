@@ -19,8 +19,6 @@ permalink: /projects/
   }
 </style>
 
-A lot of my projects start with something I want to understand. Sometimes that's a physical process I can simulate; other times it's a question I can explore with data.
-
 <div class="project-grid">
   <article class="project-card project-featured">
     <h3><a href="https://github.com/Louis-Finegan/ScoutReachFlow">ScoutReachFlow</a></h3>
