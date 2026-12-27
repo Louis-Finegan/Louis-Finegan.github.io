@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Projects
-description: My work in mathematics, computing and data.
-background: '/img/bg-post.jpg'
+title: Projects & Research
+description: 
+background: '/img/bg-projects.jpg'
 permalink: /projects/
 ---
 

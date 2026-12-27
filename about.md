@@ -28,4 +28,4 @@ I am a passionate learner and enjoy research in Applied Mathematics. Beyond my s
   <p>My visa sponsorship is arranged through <strong><a href="https://www.iena.org/employers/">IENA</a></strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
 </section>
 
-Explore my current and previous work on the [Projects page]({{ '/projects/' | relative_url }}).
+My current and previous work on the [Projects & Research page]({{ '/projects/' | relative_url }}).
