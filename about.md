@@ -11,15 +11,8 @@ background: '/img/bg-about.jpg'
   .about-box { padding: 1.5rem; margin: 2rem 0; background: #f3f7f8; border: 1px solid #e3e7e9; border-left: 4px solid #0085a1; border-radius: 0 8px 8px 0; }
   .about-box h2 { margin-top: 0; }
   .about-box p:last-child { margin-bottom: 0; }
-  .about-projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
-  .about-project { padding: 1.25rem; border: 1px solid #e3e7e9; border-top: 3px solid #0085a1; border-radius: 0 0 8px 8px; }
-  .about-project h3 { margin-top: 0; font-size: 1.25rem; line-height: 1.4; }
-  .about-project p { margin: 1rem 0 0; }
   .about-contact { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.5rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid #e3e7e9; }
   .about-contact a { text-decoration: underline; text-underline-offset: 3px; }
-  @media (max-width: 575px) {
-    .about-projects { grid-template-columns: minmax(0, 1fr); }
-  }
 </style>
 
 <img class="about-portrait" src="{{ '/img/Personal%20image.jpg' | relative_url }}" alt="Louis Finegan">
@@ -35,25 +28,4 @@ I am a passionate learner and enjoy research in Applied Mathematics. Beyond my s
   <p>My visa sponsorship is arranged through <strong><a href="https://www.iena.org/employers/">IENA</a></strong>. If you know of an internship opportunity or would like to connect, I'd love to <a href="mailto:louis.m.finegan@gmail.com">hear from you</a>.</p>
 </section>
 
-## What I've been working on
-
-A lot of my projects start with something I want to understand. Sometimes that's a physical process I can simulate; other times it's a question I can explore with data. Here are a few I've been working on.
-
-<div class="about-projects">
-  <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/NYC-Airbnb-Price-Prediction">Predicting Airbnb prices in New York City</a></h3>
-    <p>What can the details of an Airbnb listing tell us about its price? I've been exploring this with regression models, random forests, and gradient boosting, comparing which models and features give the lowest mean absolute error.</p>
-  </article>
-  <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/Convection-Diffusion-Models-Finite-Difference-Method-Python3">Diffusion-Convection Equation</a></h3>
-    <p>I've used finite-difference methods to solve convection and diffusion equations in Python. Animating the solutions lets me watch how a quantity spreads or moves, and connect the differential equation to the behaviour it describes.</p>
-  </article>
-  <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/Orbital-Manoeuvres">Exploring orbital motion</a></h3>
-    <p>Alongside my Artemis II blog posts, I've simulated orbital transfers in C and plotted the trajectories in Python. I enjoy being able to follow a calculation through to a picture of the motion.</p>
-  </article>
-  <article class="about-project">
-    <h3><a href="https://github.com/Louis-Finegan/Statistical-and-Neural-Networks-for-Modelling-Multisensory-Behaviour">Artifical Neural Networks applied to Multisensory Behaviour</a></h3>
-    <p>My undergraduate dissertation explored how people combine sights and sounds. I compared statistical models of audiovisual integration with artificial neural networks, bringing probability and machine learning together around a question about human perception.</p>
-  </article>
-</div>
+My current and previous work on the [Projects & Research page]({{ '/projects/' | relative_url }}).
